@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#100b1b" />
+  <title>A Little Surprise for Jood</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <main class="screen">
+    <section class="game-card" id="gameCard">
+      <p class="eyebrow">في مفاجئة بالاخرر</p>
+      <h1>Follow the Color</h1>
+      <p class="instruction">Tap the color shown below. Get 10 right to unlock your surprise.</p>
+      <div class="game-meta"><span id="roundLabel">ROUND 1 / 10</span><span id="scoreLabel">SCORE: 0</span></div>
+      <div class="progress-track"><div id="progressBar"></div></div>
+      <div class="prompt" id="prompt">BLUE</div>
+      <div class="choices" id="choices">
+        <button class="color-choice" data-color="red" aria-label="Red"></button>
+        <button class="color-choice" data-color="blue" aria-label="Blue"></button>
+        <button class="color-choice" data-color="green" aria-label="Green"></button>
+        <button class="color-choice" data-color="yellow" aria-label="Yellow"></button>
+      </div>
+      <p class="feedback" id="feedback" aria-live="polite">Ready? Let's go!</p>
+      <button class="start-button" id="startButton">Start game</button>
+    </section>
+
+    <section class="love-message" id="loveMessage" aria-live="polite">
+      <p class="eyebrow">YOUR SURPRISE</p>
+      <h2>I love you,<br><span>ذوديييي🤏🥺</span><i>♥</i></h2>
+      <p class="submessage">You make the world a little more beautiful. Happy Birthday. 💗</p>
+      <p class="song-note" id="songNote">Now playing: Until I Found You — Stephen Sanchez</p>
+    </section>
+  </main>
+  <audio id="finalSong" src="until-i-found-you.mp3" preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
